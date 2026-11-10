@@ -25,7 +25,6 @@ This script:
 import pathlib
 import shutil
 import xml.etree.ElementTree as ET
-import zipfile
 
 Path = pathlib.Path
 
@@ -35,14 +34,10 @@ Path = pathlib.Path
 # ============================================================
 
 DIOR_DIR = Path("datasets/DIOR")
-METADATA_DIR = DIOR_DIR / "DIOR"
 
-ANNOTATIONS_ARCHIVE = METADATA_DIR / "Annotations.zip"
-IMAGESETS_ARCHIVE = METADATA_DIR / "ImageSets.zip"
+ANNOTATIONS_DIR = DIOR_DIR / "Annotations" / "Horizontal Bounding Boxes"
 
-ANNOTATIONS_DIR = METADATA_DIR / "Annotations" / "Horizontal Bounding Boxes"
-
-MAIN_DIR = METADATA_DIR / "Main"
+MAIN_DIR = DIOR_DIR / "Main"
 
 SOURCE_TRAINVAL_IMAGES = DIOR_DIR / "JPEGImages-trainval"
 SOURCE_TEST_IMAGES = DIOR_DIR / "JPEGImages-test"
@@ -77,40 +72,6 @@ CATEGORIES = [
 ]
 
 CLASS_TO_INDEX = {category: index for index, category in enumerate(CATEGORIES)}
-
-
-# ============================================================
-# Archive extraction
-# ============================================================
-
-
-def extract_if_needed(
-    archive_path: Path,
-    expected_output: Path,
-    destination: Path,
-) -> None:
-  """Extract a ZIP archive only when its expected output is missing.
-
-  Args:
-      archive_path: Path to the ZIP archive.
-      expected_output: Path to the expected output directory or file.
-      destination: Path where the archive should be extracted.
-
-  Raises:
-      FileNotFoundError: If the archive path does not exist.
-  """
-
-  if expected_output.exists():
-    print(f"Already extracted: {expected_output}")
-    return
-
-  if not archive_path.exists():
-    raise FileNotFoundError(f"Archive not found: {archive_path}")
-
-  print(f"Extracting {archive_path} into {destination}")
-
-  with zipfile.ZipFile(archive_path, "r") as archive:
-    archive.extractall(destination)
 
 
 # ============================================================
@@ -511,25 +472,13 @@ def verify_dataset(
 # ============================================================
 
 
-def main() -> None:
+def prepare_dior_dataset() -> None:
   """Prepare the complete DIOR dataset.
 
   Raises:
       FileNotFoundError: If required DIOR directories or files are missing.
       RuntimeError: If no XML annotations are found.
   """
-
-  extract_if_needed(
-      archive_path=ANNOTATIONS_ARCHIVE,
-      expected_output=ANNOTATIONS_DIR,
-      destination=METADATA_DIR,
-  )
-
-  extract_if_needed(
-      archive_path=IMAGESETS_ARCHIVE,
-      expected_output=MAIN_DIR,
-      destination=METADATA_DIR,
-  )
 
   required_paths = [
       ANNOTATIONS_DIR,
@@ -584,7 +533,3 @@ def main() -> None:
       trainval_ids=trainval_ids,
       test_ids=test_ids,
   )
-
-
-if __name__ == "__main__":
-  main()
