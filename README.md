@@ -11,8 +11,8 @@ information about Earth AI and the different model families.
 
 ## 📘 Research Papers
 
-* FM-ChangeNet: Learning Change through Pathwise Feature Transport ([abstract](https://arxiv.org/abs/2607.04750), [pdf](https://arxiv.org/pdf/2607.04750))
-* RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-N Ranking ([abstract](https://arxiv.org/abs/2604.20623), [pdf](https://arxiv.org/pdf/2604.20623))
+* FM-ChangeNet: Learning Change through Pathwise Feature Transport, Accepted to the Conference on Neural Information Processing Systems (NeurIPS) 2026 ([abstract](https://arxiv.org/abs/2607.04750), [pdf](https://arxiv.org/pdf/2607.04750))
+* RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-N Ranking, Accepted to the Conference on Neural Information Processing Systems (NeurIPS) 2026 ([abstract](https://arxiv.org/abs/2604.20623), [pdf](https://arxiv.org/pdf/2604.20623))
 * GroundSet: A Cadastral-Grounded Dataset for Spatial Understanding with Vector Data (joint work with Roger Ferrod and Sylvain Lobry from Université Paris Cité), ECCV 2026 ([abstract](https://arxiv.org/abs/2603.14609), [pdf](https://arxiv.org/pdf/2603.14609))
 * RS-OVC: Open-Vocabulary Counting for Remote-Sensing Data - [pdf](https://link.springer.com/content/pdf/10.1007/978-3-032-31663-9_38), [ICPR 2026 slides](https://icpr2026orgteam.github.io/OralPres/446.pdf), [code](https://github.com/tamirshor7/RS-OVC). ArXiv version: ([abstract](https://arxiv.org/abs/2604.08704), [pdf](https://arxiv.org/pdf/2604.08704))
 * Type-Aware Ranking of Urban Similarity from Aerial Imagery ([abstract](https://research.google/pubs/type-aware-ranking-of-urban-similarity-from-aerial-imagery/), [pdf](https://openaccess.thecvf.com/content/WACV2026W/GeoCV/papers/Kligvasser_Type-Aware_Ranking_of_Urban_Similarity_from_Aerial_Imagery_WACVW_2026_paper.pdf))
