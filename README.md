@@ -11,6 +11,7 @@ information about Earth AI and the different model families.
 
 ## 📘 Research Papers
 
+* Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval ([abstract](https://arxiv.org/abs/2611.41201), [pdf](https://arxiv.org/pdf/2611.41201))
 * FM-ChangeNet: Learning Change through Pathwise Feature Transport, Accepted to the Conference on Neural Information Processing Systems (NeurIPS) 2026 ([abstract](https://arxiv.org/abs/2607.04750), [pdf](https://arxiv.org/pdf/2607.04750))
 * RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-N Ranking, Accepted to the Conference on Neural Information Processing Systems (NeurIPS) 2026 ([abstract](https://arxiv.org/abs/2604.20623), [pdf](https://arxiv.org/pdf/2604.20623))
 * GroundSet: A Cadastral-Grounded Dataset for Spatial Understanding with Vector Data (joint work with Roger Ferrod and Sylvain Lobry from Université Paris Cité), ECCV 2026 ([abstract](https://arxiv.org/abs/2603.14609), [pdf](https://arxiv.org/pdf/2603.14609))
