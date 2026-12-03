@@ -112,7 +112,7 @@ from which a small set of examples (e.g., tens) is chosen for user annotation.
 Step 1: Installing the Earth AI Remote Sensing package:
 
 ```python
-!pip install git+https://github.com/google-research/remote-sensing.git
+!pip install earth-ai-remote-sensing-models==0.1.1
 ```
 
 Initial imports:
